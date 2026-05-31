@@ -3,10 +3,9 @@
 **Disciplina:** Algoritmos Avançados  
 **Professor:** Diogo Winck
 
-## Integrantes
+## Estudante
 
-- Nome do Aluno 1
-- Nome do Aluno 2
+- Geovania Luiza Francisco
 
 ---
 
